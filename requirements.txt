@@ -1,0 +1,6 @@
+kivy==2.3.0
+arabic-reshaper
+python-bidi==0.4.2
+six
+requests
+certifi
